@@ -144,6 +144,17 @@ Each deployment should use its **own Supabase project**.
 
 Do not use the original developer's Supabase project unless you have explicit permission to do so.
 
+## Deploying to Vercel
+
+Import the repository into Vercel and use the repository root as the project root. Add these environment variables in the Vercel project settings for each environment you deploy (Production, Preview, and Development):
+
+- `VITE_SUPABASE_URL`: your Supabase project URL
+- `VITE_SUPABASE_ANON_KEY`: your Supabase publishable/anon key
+
+Vite embeds these values into the frontend at build time, so add them before deploying or redeploy after changing them. Never use a Supabase `service_role` key in a `VITE_` variable or frontend code.
+
+Vercel should build with `npm run build` and serve the generated `dist` directory.
+
 ---
 
 # 🤖 CASPER AI Configuration

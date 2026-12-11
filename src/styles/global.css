@@ -57,6 +57,36 @@ html, body, #root {
   -webkit-font-smoothing: antialiased;
 }
 
+.startup-screen {
+  min-height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.startup-card {
+  width: min(100%, 560px);
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-1);
+  box-shadow: var(--shadow-2);
+}
+
+.startup-title {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.startup-message {
+  color: var(--text-1);
+}
+
+.startup-message code {
+  color: var(--text-0);
+  font-family: var(--font-mono);
+}
+
 button {
   font-family: inherit;
   cursor: pointer;
